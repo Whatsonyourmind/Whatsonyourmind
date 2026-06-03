@@ -5,11 +5,11 @@ Independent developer building **deterministic, API-first tools for AI agents** 
 ---
 
 #### 🦞 [OraClaw](https://github.com/Whatsonyourmind/oraclaw) — decision-intelligence MCP server
-17 tools, 21 algorithms (contextual bandits, HiGHS LP/MIP, PageRank, Monte Carlo, CMA-ES, conformal). Sub-25ms, zero LLM cost. Listed on the MCP Registry, Glama & Smithery.
+17 tools, 21 algorithms (contextual bandits, HiGHS LP/MIP, PageRank, Monte Carlo, CMA-ES, conformal). Sub-25ms, zero LLM cost. Listed on the MCP Registry & Glama (Quality A).
 ```
 npx -y @oraclaw/mcp-server
 ```
-Live API: https://oraclaw-api.onrender.com · free tier, no key
+Live API: https://oraclaw-api.onrender.com/api/v1/health · free tier, no key
 
 #### 📊 [ModelForge](https://github.com/Whatsonyourmind/modelforge) — auditable financial-model factory
 Bulge-tier Excel models where every cell is live-formulated and every number traces back to its source page. CLI · Python · MCP-native. 14 templates, 679 passing tests.
