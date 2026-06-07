@@ -29,4 +29,16 @@ Conformal prediction for numeric decisions that need defensible uncertainty. Pri
 
 ---
 
+#### 🔬 Research
+
+I'm also an independent researcher — **Luka Stanisljevic** (Milan, Italy). These tools productize methods from my published work on private-credit systemic risk, financial-network contagion, credit-valuation machine learning, and forecast aggregation.
+
+- **ORCID:** [0009-0005-9694-4608](https://orcid.org/0009-0005-9694-4608)
+- **Google Scholar:** [scholar.google.com/citations?user=Y8zPGrMAAAAJ](https://scholar.google.com/citations?user=Y8zPGrMAAAAJ)
+- **SSRN:** [author page](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11357908)
+- **Zenodo:** [open replication materials & preprints](https://zenodo.org/search?q=stanisljevic)
+- **OpenAlex:** [A5135273334](https://openalex.org/A5135273334)
+
+---
+
 💬 **Building with any of these?** Open an issue or a discussion on the repo — happy to talk integrations, use cases, and feature requests.
